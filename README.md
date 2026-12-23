@@ -1,5 +1,14 @@
 # drawstyle
 
+Drawstyle is a community gallery for generated images. Each style has its own gallery at `/{locale}/s/{slug}/generations`, where you can compare how different images turn out with the same style.
+
+| Goal | Start here |
+| --- | --- |
+| Share a result from a skill | [Upload an image](#anonymous-skill-uploads) and include `style_slug` to place it in the matching gallery. |
+| Host a gallery | [Configure storage and secrets](#deploy-prerequisites), then seed the built-in styles. |
+
+**Uploads are public.** Anyone with the returned image URL can view it. Only upload images you want to share.
+
 ## Deploy prerequisites
 
 - D1 uses the shared `public-db` database because the Cloudflare account is limited to 10 D1 databases; all tables/indexes in this project are prefixed with `drawstyle_`.
